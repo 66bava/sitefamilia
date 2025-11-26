@@ -1,0 +1,108 @@
+
+:root {
+    --bg-color:#f5f5f5;
+    --text-color:#252326;
+}
+
+.dark {
+    --bg-color:#252326;
+    --text-color:#f5f5f5;
+}
+
+body {
+    background-color:var(--bg-color);
+    color:var(--text-color);
+    text-align:center;
+    transition:0.3s;
+}
+
+h1 {
+    color:var(--text-color);
+    font-family:'Arial Black', Gadget, sans-serif;
+    margin-top:30px;
+}
+
+h2 {
+    color:var(--text-color);
+    font-family:'Lucida Sans','Lucida Sans Regular','Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top:20px;
+}
+
+h3 {
+    color:var(--text-color);
+    font-family:'Lucida Sans','Lucida Sans Regular','Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:20px;
+    margin-top:30px;
+}
+
+h4 {
+    color:var(--text-color);
+    font-family:'Lucida Sans','Lucida Sans Regular','Lucida Grande','Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:20px;
+    margin-top:20px;
+}
+
+.pedro,.joão,.ieda,.ricardo {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+    margin:50px 0;
+}
+
+.PedroImagem,.JoãoImagem,.IedaImagem,.RicardoImagem {
+    width:300px;
+    height:auto;
+    margin:0;
+    border-radius:15px;
+}
+
+.lista-pedro,.lista-joão,.lista-ieda,.lista-ricardo {
+    text-align:left;
+    margin:0;
+    font-size:15px;
+    color:var(--text-color);
+    font-family:'Arial Black', Gadget, sans-serif;
+    list-style-position:inside;
+}
+
+
+#theme-toggle {
+    position:fixed;
+    top:20px;
+    right:20px;
+    padding:10px 20px;
+    cursor:pointer;
+    border:none;
+    background:transparent;
+    color:var(--text-color);
+    border:2px solid var(--text-color);
+    border-radius:8px;
+    transition:0.3s;
+}
+
+#theme-toggle:hover {
+    opacity:0.7;
+}
+
+#mostrarFrase,
+#mensagemBtn {
+    padding:10px 20px;
+    font-size:16px;
+    border:2px solid var(--text-color);
+    background:transparent;
+    color:var(--text-color);
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+    margin:10px;
+}
+
+#mostrarFrase:hover,
+#mensagemBtn:hover {
+    opacity:0.7;
+}
+
+#mostrarFrase, #mensagemBtn {
+    display:inline-block;
+}
